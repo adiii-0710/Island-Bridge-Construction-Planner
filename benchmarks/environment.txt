@@ -1,0 +1,10 @@
+OS: macOS-27.2.1-arm64-arm-64bit
+CPU: arm64 (model string unavailable in this environment)
+RAM: unavailable; system memory query is restricted
+Compiler: Apple clang version 21.0.0 (clang-2100.4.1.1)
+Python: 3.9.6
+Pandas: 2.3.3
+Matplotlib: 3.9.4
+Repetitions: 5 per size/density/algorithm; seeds fixed by generator
+Compile flags: C++17 -O2 -Wall -Wextra -pedantic
+Memory values: implementation-based auxiliary-storage estimates, not OS peak RSS

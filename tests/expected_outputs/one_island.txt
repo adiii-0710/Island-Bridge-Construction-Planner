@@ -1,0 +1,1 @@
+no bridge applicable (fewer than two islands)

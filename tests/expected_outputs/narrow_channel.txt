@@ -1,0 +1,1 @@
+minimum bridge length = 3 water cell(s)
